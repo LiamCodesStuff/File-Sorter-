@@ -11,4 +11,4 @@ Requires Python 3.6 or newer.
 2. Open `organize.py` (or whatever you named the file)
 3. Change the folder path to the folder you want to organize
 4. Run it
-5. Your folder will now be organize and files will be sorted based off their file type
+5. Your folder will now be organized and files will be sorted based off their file type
