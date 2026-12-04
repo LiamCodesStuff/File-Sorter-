@@ -1,9 +1,8 @@
 import os
 import shutil
 
-
-folder_path = "/home/liam/Downloads"
-
+#Change this to the folder you want to organize 
+folder_path = "/home/youruser/Downloads"
 
 file_types = {
     "Images": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".svg", ".ico"],
