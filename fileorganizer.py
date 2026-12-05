@@ -12,7 +12,7 @@ file_types = {
     "Archives": [".zip", ".rar", ".7z", ".tar", ".gz", ".bz2"],
     "Executable Files": [".exe", ".msi", ".bat", ".cmd"],
     "Code": [".py", ".js", ".html", ".css", ".json", ".xml", ".java", ".cpp", ".c"],
-    "Non Windows 11 Files": [".dmg", ".pkg", ".deb", ".rpm"],
+    "Non Windows Files": [".dmg", ".pkg", ".deb", ".rpm"],
     "Fonts": [".ttf", ".otf", ".woff", ".woff2"],
     "Other": []
 }
