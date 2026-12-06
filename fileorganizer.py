@@ -16,7 +16,6 @@ file_types = {
 
 
 def get_category(filename):
-    """Return the category folder name for a file, or "Other" if nothing matches."""
     ext = os.path.splitext(filename)[1].lower()
     for folder, extensions in file_types.items():
         if ext in extensions:
@@ -25,10 +24,7 @@ def get_category(filename):
 
 
 def unique_path(target_folder, filename):
-    """Return a path in target_folder that doesn't exist yet.
-
-    photo.jpg -> photo (1).jpg -> photo (2).jpg ... so nothing gets overwritten.
-    """
+  
     name, ext = os.path.splitext(filename)
     candidate = os.path.join(target_folder, filename)
     counter = 1
@@ -39,8 +35,6 @@ def unique_path(target_folder, filename):
 
 
 def clear_category_names(folder_path):
-    """Rename any file that has the same name as a category (like a file called "Music"),
-    so the category folder can be created. The renamed file gets sorted into Other later."""
     for folder in file_types:
         path = os.path.join(folder_path, folder)
         if os.path.isfile(path):
@@ -58,11 +52,10 @@ def organize(folder_path):
     for filename in os.listdir(folder_path):
         file_path = os.path.join(folder_path, filename)
 
-        # Leave folders (including the category folders) and hidden files alone
         if os.path.isdir(file_path) or filename.startswith("."):
             continue
 
-        # Skip this script itself if it's inside the folder being sorted
+   
         if os.path.abspath(file_path) == os.path.abspath(__file__):
             continue
 
