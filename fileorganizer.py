@@ -24,7 +24,6 @@ def get_category(filename):
 
 
 def unique_path(target_folder, filename):
-
     name, ext = os.path.splitext(filename)
     candidate = os.path.join(target_folder, filename)
     counter = 1
@@ -54,8 +53,7 @@ def organize(folder_path):
 
         if os.path.isdir(file_path) or filename.startswith("."):
             continue
-
-
+            
         if os.path.abspath(file_path) == os.path.abspath(__file__):
             continue
 
