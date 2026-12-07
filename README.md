@@ -9,7 +9,7 @@ Requires Python 3.6 or newer.
 
 1. Download or clone this repository
 2. Run `fileorganizer.py` (for example `python fileorganizer.py`)
-3. Type or paste the path of the folder you want to organize and press Enter (`~/Downloads` and paths in quotes work too)
+3. Type or paste the path of the folder you want to organize and enter
 4. Your folder will now be organized and files will be sorted based off their file type
 
 # Using a hardcoded path (optional)
@@ -24,6 +24,6 @@ Leave it as `FOLDER_PATH = ""` to be asked for the folder instead.
 
 # How it sorts
 - Files go into a folder for their category (Images, Music, Documents, ...)
-- Files with an unknown or no extension go into `Other`
-- Nothing is overwritten: if a file with the same name already exists, the new one is saved as `name (1).ext`
+- Files with an unknown or no extension go into `Other` 
+- Duplicate files are not overwritten and instead make another duplicate +1. `file.txt` `file.txt(1)` 
 - Folders and hidden files are left alone
