@@ -1,8 +1,8 @@
 import os
 import shutil
 
-# Optional: put a folder path here to skip the question, e.g. "~/Downloads" or r"C:\Users\You\Downloads"
-# Leave it empty ("") to be asked every time.
+#Put a folder path here to not be asked what folder to sort and instead have a hardcoded folder.
+#Leave it empty ("") to be asked for what folder you want to sort.
 FOLDER_PATH = ""
 
 file_types = {
