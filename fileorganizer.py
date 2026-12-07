@@ -1,6 +1,10 @@
 import os
 import shutil
 
+# Optional: put a folder path here to skip the question, e.g. "~/Downloads" or r"C:\Users\You\Downloads"
+# Leave it empty ("") to be asked every time.
+FOLDER_PATH = ""
+
 file_types = {
     "Images": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp", ".svg", ".ico"],
     "Videos": [".mp4", ".mov", ".avi", ".mkv", ".webm", ".flv", ".wmv"],
@@ -53,7 +57,7 @@ def organize(folder_path):
 
         if os.path.isdir(file_path) or filename.startswith("."):
             continue
-            
+
         if os.path.abspath(file_path) == os.path.abspath(__file__):
             continue
 
@@ -77,8 +81,12 @@ def organize(folder_path):
 
 
 if __name__ == "__main__":
-    folder_path = input("Enter the folder you want to organize: ").strip().strip('"')
-    folder_path = os.path.expanduser(folder_path)
+    if FOLDER_PATH:
+        folder_path = FOLDER_PATH
+    else:
+        folder_path = input("Enter the folder you want to organize: ")
+
+    folder_path = os.path.expanduser(folder_path.strip().strip('"').strip("'"))
 
     if not os.path.isdir(folder_path):
         print(f"That folder doesn't exist: {folder_path}")
