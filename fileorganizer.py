@@ -1,7 +1,7 @@
 import os
 import shutil
 
-#Put a folder path here to not be asked what folder to sort and instead have a hardcoded folder.
+#Put a folder path here to not be asked what folder to sort and instead have a hardcoded folder that is automatically sorted.
 #Leave it empty ("") to be asked for what folder you want to sort.
 FOLDER_PATH = ""
 
