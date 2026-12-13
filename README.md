@@ -27,3 +27,7 @@ Leave it as `FOLDER_PATH = ""` to be asked for the folder instead.
 - Files with an unknown or no extension go into `Other` 
 - Duplicate files are not overwritten and instead make another duplicate +1. `file.txt` `file.txt(1)` 
 - Folders and hidden files are left alone
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
